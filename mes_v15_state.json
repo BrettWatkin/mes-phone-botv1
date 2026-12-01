@@ -2,9 +2,13 @@
   "balance": 9917.5,
   "daily_date": "2026-12-01",
   "daily_pnl": 0.0,
-  "last_candle_ct": "2026-12-01T11:00:00-06:00",
+  "last_candle_ct": "2026-12-01T13:00:00-06:00",
   "mode": "SIMULATED_NO_BROKER",
   "pending_direction": null,
-  "position": null,
+  "position": {
+    "direction": 1,
+    "entry": 7414.0,
+    "entry_time_ct": "2026-12-01T12:45:00-06:00"
+  },
   "trade_count": 6
 }
