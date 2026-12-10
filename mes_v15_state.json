@@ -1,8 +1,8 @@
 {
   "balance": 9955.0,
-  "daily_date": "2026-12-09",
-  "daily_pnl": 12.5,
-  "last_candle_ct": "2026-12-09T14:35:00-06:00",
+  "daily_date": "2026-12-10",
+  "daily_pnl": 0.0,
+  "last_candle_ct": "2026-12-10T08:45:00-06:00",
   "mode": "SIMULATED_NO_BROKER",
   "pending_direction": null,
   "position": null,
